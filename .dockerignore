@@ -1,0 +1,10 @@
+**/node_modules
+**/dist
+**/.next
+**/.env*
+.git
+**/coverage
+**/test-results
+**/playwright-report
+*.pdf
+*.log
